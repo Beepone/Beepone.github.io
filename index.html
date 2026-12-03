@@ -97,6 +97,18 @@ h2{font-family:Silkscreen,monospace;font-size:36px;margin:4px 0 20px}
 a.card{display:block;color:inherit;text-decoration:none;transition:border-color .15s,transform .15s}
 a.card:hover,a.card:focus-visible{border-color:#ffd36b;transform:translateY(-2px)}
 .card .tag{display:block;margin-top:10px;font-family:Silkscreen,monospace;font-size:11px;letter-spacing:.04em;color:#ffb35c}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:18px;margin:0 0 22px}
+.art{display:flex;flex-direction:column;padding:0;text-align:left;cursor:zoom-in;color:inherit;font:inherit;background:rgba(10,7,12,.55);border:2px solid rgba(255,255,255,.14);transition:border-color .15s,transform .15s}
+.art:hover,.art:focus-visible{border-color:#ffd36b;transform:translateY(-2px);outline:none}
+.art img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;image-rendering:pixelated;background:#0d0a10;padding:10px;box-sizing:border-box}
+.art .cap{padding:10px 12px 12px}
+.art .cap b{display:block;font-family:Silkscreen,monospace;font-weight:normal;font-size:13px;color:#fff4e3}
+.art .cap .tag{display:block;margin-top:6px;font-family:Silkscreen,monospace;font-size:11px;color:#ffb35c}
+#lb{border:2px solid #ffb35c;background:#0d0a10;color:#e3d4c3;padding:14px;max-width:96vw;max-height:94vh}
+#lb::backdrop{background:rgba(0,0,0,.8)}
+#lb img{display:block;image-rendering:pixelated;margin:0 auto}
+#lb p{margin:10px 0 0;font-size:14px;max-width:70ch}
+#lb button{position:absolute;top:6px;right:6px;font-family:Silkscreen,monospace;background:#ffd36b;color:#1a1012;border:2px solid #1a1012;cursor:pointer;padding:2px 8px}
 .links{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}
 .links a{display:inline-block;font-family:Silkscreen,monospace;font-size:12px;padding:8px 12px;color:#f6efe6;background:rgba(10,7,12,.55);border:2px solid rgba(255,255,255,.14);text-decoration:none}
 .links a:hover,.links a:focus-visible{border-color:#ffd36b}
@@ -232,6 +244,17 @@ a.card:hover,a.card:focus-visible{border-color:#ffd36b;transform:translateY(-2px
 <section id="art" class="cave" style="background-image:var(--t_cave)">
   <div class="wrap">
     <h2 style="padding-top:calc(12px * var(--s))">Art + videos</h2>
+    <div class="gallery">
+      <button class="art" type="button" data-cap="Silly Wizard battle mockup · A scene mockup for an isometric game I designed: tiles, ogres, UI and the turn timer."><img src="assets/art/silly-wizard-scene.png?v=8fd28641" alt="Silly Wizard battle mockup" loading="lazy"><span class="cap"><b>Silly Wizard battle mockup</b><span class="tag">Project Silly Wizard</span></span></button>
+      <button class="art" type="button" data-cap="Ogre idle animation · The ogre character animated on a few of the isometric tiles."><img src="assets/art/silly-wizard-ogre.gif?v=2db579b6" alt="Ogre idle animation" loading="lazy"><span class="cap"><b>Ogre idle animation</b><span class="tag">Project Silly Wizard</span></span></button>
+      <button class="art" type="button" data-cap="Isometric tile set · Grass, dirt, rock and water blocks for the isometric world."><img src="assets/art/silly-wizard-tiles.png?v=2d0667f5" alt="Isometric tile set" loading="lazy"><span class="cap"><b>Isometric tile set</b><span class="tag">Project Silly Wizard</span></span></button>
+      <button class="art" type="button" data-cap="Ogre variants · Palette and shape tests for the ogre."><img src="assets/art/silly-wizard-ogre-variants.png?v=1ab23041" alt="Ogre variants" loading="lazy"><span class="cap"><b>Ogre variants</b><span class="tag">Project Silly Wizard</span></span></button>
+      <button class="art" type="button" data-cap="Creature concepts · Early concepts for a “you are your own opponent” idea."><img src="assets/art/silly-wizard-creatures.png?v=f88a0c11" alt="Creature concepts" loading="lazy"><span class="cap"><b>Creature concepts</b><span class="tag">Project Silly Wizard</span></span></button>
+      <button class="art" type="button" data-cap="Glyph Knight tile set · The cave tiles, ladders, doors and character lineup from my solo jam game."><img src="assets/art/glyph-knight-tileset.png?v=83bd8205" alt="Glyph Knight tile set" loading="lazy"><span class="cap"><b>Glyph Knight tile set</b><span class="tag">Glyph Knight</span></span></button>
+      <button class="art" type="button" data-cap="Space background · A tiling space background I made for my itch.io page."><img src="assets/art/space-bg.png?v=8cb6a04c" alt="Space background" loading="lazy"><span class="cap"><b>Space background</b><span class="tag">itch.io page</span></span></button>
+      <button class="art" type="button" data-cap="Loot Lasso banner · Banner layout and logo design by me; characters by Micah Schmidt."><img src="assets/art/loot-lasso-banner.png?v=69a4cfaa" alt="Loot Lasso banner" loading="lazy"><span class="cap"><b>Loot Lasso banner</b><span class="tag">Loot Lasso</span></span></button>
+      <button class="art" type="button" data-cap="Loot Lasso cover · Cover layout and logo by me; characters by Micah Schmidt."><img src="assets/art/loot-lasso-cover.png?v=c158f00c" alt="Loot Lasso cover" loading="lazy"><span class="cap"><b>Loot Lasso cover</b><span class="tag">Loot Lasso</span></span></button>
+    </div>
     <div class="grid" id="g-art">
       <a class="card" href="https://www.artstation.com/beepone" target="_blank" rel="noopener"><h3>Pixel art</h3><p>Characters, scenes and sprites, including every piece of art on this page.</p><span class="tag">ArtStation</span></a>
       <a class="card" href="https://www.youtube.com/shorts/XwsWVFcF0dU" target="_blank" rel="noopener"><h3>Loot Lasso trailer</h3><p>A 30-second trailer cut to the game's main theme.</p><span class="tag">YouTube Short</span></a>
@@ -411,6 +434,15 @@ t.onclick=()=>{const on=document.body.classList.toggle('explain');t.setAttribute
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window){
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const v=e.target; if(e.isIntersecting){ v.preload='auto'; v.play().catch(()=>{}); } else v.pause(); }),{threshold:.4});
   vids.forEach(v=>io.observe(v)); } }</script>
+<dialog id="lb" aria-label="Artwork"><button type="button">Close</button><img alt=""><p></p></dialog>
+<script>{ const lb=document.getElementById('lb'), li=lb.querySelector('img'), lp=lb.querySelector('p');
+function fitArt(){ const w=li.naturalWidth,h=li.naturalHeight; if(!w) return; const d=devicePixelRatio||1;
+  const k=Math.max(1,Math.floor(Math.min(innerWidth*.9/w, innerHeight*.75/h)*d))/d; li.style.width=(w*k)+'px'; li.style.height=(h*k)+'px'; }
+li.addEventListener('load',fitArt); addEventListener('resize',()=>lb.open&&fitArt());
+document.addEventListener('click',e=>{ const b=e.target.closest('.art'); if(!b) return; const im=b.querySelector('img');
+  li.style.width=li.style.height=''; li.alt=im.alt; li.src=im.currentSrc||im.src; lp.textContent=b.dataset.cap; lb.showModal(); if(li.complete) fitArt(); });
+lb.querySelector('button').addEventListener('click',()=>lb.close());
+lb.addEventListener('click',e=>{ if(e.target===lb) lb.close(); }); }</script>
 <div id="player" role="region" aria-label="Music player"><button class="x" type="button">Close</button></div>
 <script>
 {
