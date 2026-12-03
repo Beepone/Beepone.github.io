@@ -161,7 +161,7 @@ a.card:hover,a.card:focus-visible{border-color:#ffd36b;transform:translateY(-2px
   <div class="wrap">
     <h2>Games</h2>
     <div class="grid" id="g-games">
-      <a class="card" href="https://beepone.itch.io/loot-lasso" target="_blank" rel="noopener"><img class="shot" src="assets/shots/loot-lasso.jpg?v=63e3d7ad" alt="" loading="lazy"><h3>Loot Lasso</h3><p>Lasso the most loot before your opponent in a two-minute showdown. brainCloud ranked it the most challenging game of their jam.</p><p class="role"><b>My role:</b> game design, music, sound effects, UI and pixel fonts. Code built with AI assistance. Characters by Micah Schmidt, environments by Tess Crockett.</p><span class="tag">Action · Game jam</span></a>
+      <a class="card" href="https://beepone.itch.io/loot-lasso" target="_blank" rel="noopener"><video class="shot" src="assets/clips/loot-lasso.mp4?v=8659d9bc" poster="assets/shots/loot-lasso.jpg?v=63e3d7ad" muted loop playsinline preload="none" aria-hidden="true"></video><h3>Loot Lasso</h3><p>Lasso the most loot before your opponent in a two-minute showdown. brainCloud ranked it the most challenging game of their jam.</p><p class="role"><b>My role:</b> game design, music, sound effects, UI and pixel fonts. Code built with AI assistance. Characters by Micah Schmidt, environments by Tess Crockett.</p><span class="tag">Action · Game jam</span></a>
       <a class="card" href="https://beepone.itch.io/whalefall" target="_blank" rel="noopener"><img class="shot" src="assets/shots/whalefall.jpg?v=d6184d21" alt="" loading="lazy"><h3>Whalefall</h3><p>Manage a submarine crew and build a deck to explore the deep ocean and defeat sea monsters.</p><p class="role"><b>My role:</b> programming and music, plus UI and art contributions. AI-assisted code, fully reviewed and understood by me. Monster designs and environments by Tess Crockett; characters, cards and ship design by Micah Schmidt.</p><span class="tag">Card game · In development</span></a>
       <a class="card" href="https://beepone.itch.io/glyph-knight" target="_blank" rel="noopener"><img class="shot" src="assets/shots/glyph-knight.jpg?v=82b907ed" alt="" loading="lazy"><h3>Glyph Knight</h3><p>Decipher glyphs, jump chasms and... fix your keybinds.</p><p class="role"><b>My role:</b> solo game jam project. Design, programming, art and music, all by me.</p><span class="tag">Platformer · Solo</span></a>
       <a class="card" href="https://beepone.itch.io/a-visit-from-venus" target="_blank" rel="noopener"><img class="shot" src="assets/shots/a-visit-from-venus.jpg?v=ca2ecb99" alt="" loading="lazy"><h3>A Visit From Venus</h3><p>When you get visited by the goddess of love, your love life won't be so boring anymore.</p><p class="role"><b>My role:</b> music, and visual scripting in Unity with Micah Schmidt. Character art by Tess Crockett, Micah Schmidt, Ava Anderson and Kai Voll; environments by Tess Crockett; writing by Tess Crockett and Mohammed Jaffrey.</p><span class="tag">Visual novel</span></a>
@@ -407,6 +407,10 @@ t.onclick=()=>{const on=document.body.classList.toggle('explain');t.setAttribute
 }
 </script>
 
+<script>{ const vids=document.querySelectorAll('video.shot');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{ const v=e.target; if(e.isIntersecting){ v.preload='auto'; v.play().catch(()=>{}); } else v.pause(); }),{threshold:.4});
+  vids.forEach(v=>io.observe(v)); } }</script>
 <div id="player" role="region" aria-label="Music player"><button class="x" type="button">Close</button></div>
 <script>
 {
